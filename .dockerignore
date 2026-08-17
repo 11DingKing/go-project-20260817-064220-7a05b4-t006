@@ -1,0 +1,9 @@
+.work/
+.work2/
+.work*/
+**/*.tmp
+**/result.json
+**/result.csv
+.git/
+.gitignore
+*.md
